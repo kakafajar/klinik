@@ -1,0 +1,21 @@
+# Dependencies
+node_modules/
+vendor/
+
+# Environment
+.env
+.env.local
+
+# OS Files
+.DS_Store
+Thumbs.db
+*.log
+
+# Build Outputs (Optional - keep public if you want to deploy directly from git)
+# public/
+dist/
+assets/css/output.css
+
+# IDE
+.vscode/
+.idea/
